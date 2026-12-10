@@ -1,0 +1,328 @@
+.reachout-page {
+  background: #fff;
+}
+
+.reachout-container {
+  width: min(1400px, calc(100% - 72px));
+  margin-inline: auto;
+}
+
+.reachout-hero {
+  background:
+    radial-gradient(ellipse at 86% 30%, rgba(32, 75, 151, .48), transparent 38%),
+    #001848;
+  color: #fff;
+}
+
+.reachout-hero > .reachout-container {
+  min-height: 184px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-block: 35px 31px;
+}
+
+.reachout-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, .72);
+  font-size: 10px;
+}
+
+.reachout-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.reachout-breadcrumb a:hover {
+  color: white;
+}
+
+.reachout-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  color: var(--gold-light);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.reachout-eyebrow::before {
+  width: 14px;
+  height: 2px;
+  background: var(--red-secondary);
+  content: '';
+}
+
+.reachout-hero h1 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-family: 'Baloo 2', Manrope, sans-serif;
+  font-size: clamp(28px, 3.6vw, 37px);
+  font-weight: 800;
+  letter-spacing: -.7px;
+  line-height: 1.12;
+}
+
+.reachout-hero > .reachout-container > p:last-child {
+  max-width: 640px;
+  margin: 0;
+  color: rgba(255, 255, 255, .8);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.reachout-content {
+  padding-block: 42px 64px;
+}
+
+.reachout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+}
+
+.reachout-form,
+.reachout-contact-card,
+.reachout-branch-card {
+  border: 1px solid #e4e9f2;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 24, 72, .06);
+}
+
+.reachout-form {
+  display: grid;
+  gap: 14px;
+  padding: 28px 26px 26px;
+}
+
+.reachout-form h2,
+.reachout-contact-card h2,
+.reachout-branch-card h2 {
+  margin: 0;
+  color: var(--navy);
+  font-family: 'Baloo 2', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -.35px;
+  line-height: 1.15;
+}
+
+.reachout-form-intro,
+.reachout-contact-card > p {
+  margin: -7px 0 3px;
+  color: #707b90;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.reachout-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.reachout-form input,
+.reachout-form select,
+.reachout-form textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 14px;
+  border: 1px solid #dfe5ef;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  color: #33415c;
+  font-family: 'Figtree', sans-serif;
+  font-size: 13px;
+}
+
+.reachout-form input::placeholder,
+.reachout-form textarea::placeholder {
+  color: #929bad;
+}
+
+.reachout-form input:focus,
+.reachout-form select:focus,
+.reachout-form textarea:focus {
+  border-color: #798eae;
+  box-shadow: 0 0 0 3px rgba(0, 24, 72, .08);
+}
+
+.reachout-form select {
+  appearance: auto;
+}
+
+.reachout-form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.reachout-form .button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 3px;
+  border-radius: 999px;
+  background: #c90000;
+  box-shadow: 0 10px 20px rgba(192, 0, 0, .22);
+  font-size: 14px;
+}
+
+.reachout-form .button:hover {
+  background: #a90000;
+}
+
+.reachout-form-message {
+  margin: 0;
+  color: #315e42;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.reachout-sidebar {
+  display: grid;
+  gap: 16px;
+}
+
+.reachout-contact-card {
+  padding: 24px 22px 18px;
+  border-color: #f0e5d2;
+  background: #fbf6ec;
+  box-shadow: none;
+}
+
+.reachout-contact-card h2 {
+  font-size: 22px;
+}
+
+.reachout-contact-card > p {
+  margin: 2px 0 13px;
+}
+
+.reachout-contact-row {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid rgba(0, 24, 72, .08);
+}
+
+.reachout-contact-row:last-child {
+  border-bottom: 0;
+}
+
+.reachout-contact-icon {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #fff;
+}
+
+.reachout-contact-icon--navy { background: var(--navy); }
+.reachout-contact-icon--red { background: var(--red); }
+.reachout-contact-icon--green { background: #20c56a; }
+.reachout-contact-icon--gold { background: var(--gold); color: var(--navy); }
+
+.reachout-contact-row > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 6px;
+}
+
+.reachout-contact-row strong {
+  width: 100%;
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.reachout-contact-row a,
+.reachout-phone-divider {
+  color: #69758b;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.reachout-contact-row a:hover {
+  color: var(--red);
+  text-decoration: underline;
+}
+
+.reachout-branch-card {
+  padding: 22px 22px 20px;
+  box-shadow: none;
+}
+
+.reachout-city-tag {
+  display: inline-flex;
+  min-height: 22px;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 14px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+}
+
+.reachout-city-tag--red {
+  background: var(--red);
+}
+
+.reachout-branch-card h2 {
+  margin: 9px 0 6px;
+  font-size: 19px;
+}
+
+.reachout-branch-card p {
+  margin: 0;
+  color: #707b90;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .reachout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reachout-hero > .reachout-container {
+    min-height: 0;
+    padding-block: 30px;
+  }
+}
+
+@media (max-width: 520px) {
+  .reachout-container {
+    width: min(100% - 36px, 1400px);
+  }
+
+  .reachout-hero h1 {
+    font-size: 30px;
+  }
+
+  .reachout-content {
+    padding-block: 20px 36px;
+  }
+
+  .reachout-form,
+  .reachout-contact-card,
+  .reachout-branch-card {
+    padding-inline: 18px;
+  }
+}

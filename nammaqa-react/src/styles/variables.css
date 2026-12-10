@@ -1,0 +1,24 @@
+:root {
+  font-family: 'Figtree', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0e1c3d;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #0e1c3d;
+  --muted: #5c6377;
+  --green: #c00000;
+  --green-dark: #a00000;
+  --mint: #fbf6ec;
+  --line: #e7eaf1;
+  --paper: #fff;
+  --lavender: #f0edff;
+  --container: 1200px;
+  --navy: #001848;
+  --navy-secondary: #0a2a63;
+  --red: #c00000;
+  --red-secondary: #e01818;
+  --gold: #e0a828;
+  --gold-light: #f2c04c;
+  --background-dark: #001024;
+}
